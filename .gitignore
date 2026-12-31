@@ -1,0 +1,46 @@
+# 本地设置与个人数据
+设置.json
+设置.json.tmp
+
+# 构建产物
+bin/
+obj/
+*.exe
+*.pdb
+*.dll
+*.cache
+
+# 日志与调试
+*.log
+*.tmp
+*.bak
+InternalTrace.*.log
+
+# 截图与游戏文件
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.bmp
+*.gif
+*.mp4
+*.wav
+
+# 打包产物
+*.zip
+*.7z
+*.rar
+
+# 系统与编辑器
+Thumbs.db
+.DS_Store
+desktop.ini
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# 含本机信息的临时脚本
+*.py
+*.reg
